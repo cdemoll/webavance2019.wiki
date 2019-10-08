@@ -9,35 +9,36 @@ Pour configurer VS Code Studio:
 
 Configuration environnement:
 
-  >   "editor.tabSize": 3,
->     "editor.renderWhitespace": "boundary",
->     "explorer.confirmDragAndDrop": false,
->     "telemetry.enableTelemetry": false,
->     "telemetry.enableCrashReporter": false,
->     "prettier.printWidth": 120,
->     "prettier.singleQuote": true,
->     "prettier.tabWidth": 3,
->     "[javascript]": {
->         "editor.defaultFormatter": "vscode.typescript-language-features"
->     },
->     "eslint.alwaysShowStatus": true,
->     "eslint.autoFixOnSave": true,
->     "eslint.validate": [
->         {
->             "language": "vue",
->             "autoFix": true
->         },
->         {
->             "language": "html",
->             "autoFix": true
->         },
->         {
->             "language": "javascript",
->             "autoFix": true
->         }
->     ],
->     "editor.formatOnSave": true,
->     "vetur.dev.logLevel": "DEBUG",
->     "vetur.format.options.tabSize": 3,
->     "vetur.validation.template": false
+ "editor.tabSize": 3,
+  "emmet.includeLanguages": {
+    "vue": "html"
+  },
+  "vetur.validation.template": false,
+  "eslint.validate": [
+    {
+      "language": "vue",
+      "autoFix": true
+    },
+    {
+      "language": "html",
+      "autoFix": true
+    },
+    {
+      "language": "javascript",
+      "autoFix": true
+    }
+  ],
+  "eslint.autoFixOnSave": true,
+  "editor.formatOnSave": true,
+  "vetur.format.options.tabSize": 3,
+  "prettier.tabWidth": 3,
+  "explorer.confirmDragAndDrop": false,
+  "telemetry.enableTelemetry": false,
+  "telemetry.enableCrashReporter": false,
+  "prettier.printWidth": 120,
+  "prettier.singleQuote": true,
+  "[javascript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "eslint.alwaysShowStatus": true,
 ***
